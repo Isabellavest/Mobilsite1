@@ -1,0 +1,70 @@
+/*************** Reset *********************/
+* {
+  margin: 1rem;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 2px solid rgb(143, 54, 140);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+@font-face {
+  font-family: Montserrat;
+  src: url(./Font/montserrat-variablefont_wght-webfont.woff) format("woff"),
+    url(./Font/montserrat-variablefont_wght-webfont.woff2) format("woff2");
+}
+
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+}
+
+.d1 dt {
+  background-color: rgb(241, 130, 208);
+  color: rgb(25, 5, 5);
+  padding: 10px;
+}
+
+.d1 dd {
+  margin-left: 1rem;
+  padding: 10px;
+}
+
+.d1 {
+  border: 2px solid rgb(143, 54, 140);
+  border-radius: 8px;
+  padding: 4px;
+}
+main {
+  padding: 10x;
+}
+
+h1 {
+  font-family: "Gravitas One", serif;
+}
+
+p {
+  font-family: "Times New Roman", Times, serif;
+}
+
+header {
+  background-color: rgb(219, 90, 204);
+  border: 2px solid rgb(143, 54, 140);
+  border-radius: 8px;
+  padding: 4px;
+}
+body {
+  background-color: rgb(240, 167, 234);
+}
+
+footer {
+  font-family: "Gravitas One", serif;
+  text-align: center;
+  margin: 3rem;
+}
